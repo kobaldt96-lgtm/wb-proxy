@@ -1,0 +1,11 @@
+{
+  "name": "wb-proxy",
+  "version": "1.0.0",
+  "description": "Простой HTTP/HTTPS прокси сервер",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["proxy", "http", "https"],
+  "license": "MIT"
+}
